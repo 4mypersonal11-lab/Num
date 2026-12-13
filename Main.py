@@ -452,7 +452,7 @@ def build_ui():
 
         gr.Markdown(
             "<div class='footer'>"
-            "👨‍💻 **Developer:** @Lejent36  |  "
+            "👨‍💻 **Developer:** @heart_of_public  |  "
             "📢 **Channel:** https://t.me/sufiyanr31"
             "</div>",
             elem_classes="footer"
